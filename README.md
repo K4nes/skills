@@ -1,7 +1,7 @@
 <h1 align="center">skills</h1>
 
 <p align="center">
-  <strong>Personal agent skills for coding agents — write a pro README, and explain UI changes with before/after evidence.</strong>
+  <strong>Reusable skills for coding agents — installable in one command.</strong>
 </p>
 
 <p align="center">
