@@ -6,6 +6,7 @@ Personal agent skills.
 
 | Skill | Description |
 | --- | --- |
+| [readme-init](readme-init/SKILL.md) | Writes or rewrites a README with a scannable, professional structure that general users can follow. |
 | [ui-previews](ui-previews/SKILL.md) | Explains UI changes with before/after screenshots and an annotated HTML report. |
 
 ## Install
