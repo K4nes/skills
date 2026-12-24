@@ -1,0 +1,61 @@
+/* Host contract for DitherSurface. Give inline hosts a definite height or use a size modifier. */
+
+.dither-surface {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.dither-surface > canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.dither-surface.is-interactive {
+  cursor: pointer;
+}
+
+.dither-surface:focus-visible {
+  outline: 2px solid var(--dither-focus, #79c0f0);
+  outline-offset: 3px;
+}
+
+/* Full-viewport background mode; pair with content wrapped in position:relative; z-index:1. */
+.dither-surface.is-fixed {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  height: auto;
+}
+
+.dither-surface.is-fixed:focus-visible {
+  outline-offset: -6px;
+}
+
+.dither-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Standalone inline modifiers that do not depend on a pre-sized parent. */
+.dither-surface-square {
+  aspect-ratio: 1 / 1;
+  height: auto;
+}
+
+.dither-surface-banner {
+  aspect-ratio: 16 / 7;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dither-surface, .dither-surface *, .dither-surface *::before, .dither-surface *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
